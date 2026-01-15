@@ -1,0 +1,8 @@
+{
+  "Version": "1.0.2",
+  "BuildNumber": "20260115",
+  "ReleaseDate": "2026-01-15T10:00:00Z",
+  "Changelog": "- Fixed login bug.\n- Added new reporting features.",
+  "IsCritical": false,
+  "DownloadUrl": "https://github.com/engAhmad/AJYALPRO-Public/releases/download/v1.0.2/AJYALPRO_Update.zip"
+}
